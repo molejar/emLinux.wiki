@@ -1,12 +1,12 @@
 * [[Home]]
 
-* [[Getting started | Getting_started]]
+* [[Getting started | getting_started]]
 
-* [[VM | Embedded Linux VM]]
+* [[VM | embedded_linux_vm]]
 
 * [[Build Commands]]
-  * [[Toolchain | Toolchain]]
-  * [[Bootloader | Bootloader]]
-  * [[Kernel  | Kernel]]
-  * [[RootFS | RootFS]]
-  * [[SDImage | SDImage]]
+  * [[Toolchain | toolchain]]
+  * [[Bootloader | bootloader]]
+  * [[Kernel  | kernel]]
+  * [[RootFS | rootfs]]
+  * [[SDImage | sd_image]]
