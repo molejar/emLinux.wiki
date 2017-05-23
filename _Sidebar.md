@@ -1,10 +1,12 @@
 * [[Home]]
+
 * [[Getting started | Getting_started]]
 
-* [[Toolchain]]
-* [[Bootloader]]
-* [[Kernel]]
-* [[RootFS]]
-* [[Boot Image]]
-
 * [[VM]]
+
+* [[Commands]]
+  * [[build_toolchain]]
+  * [[build_uboot]]
+  * [[build_kernel]]
+  * [[build_rootfs]]
+  * [[build_image]]
