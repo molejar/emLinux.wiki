@@ -1,11 +1,11 @@
-# Embedded Linux VM
+## Embedded Linux VM
 
 Embedded Linux VM is a Virtual Machine for local embedded Linux development, build with Vagrant tool
 
 This project aims to make spinning up a simple local development environment incredibly quick and easy for i.MX platforms.
 It should take 5-10 minutes to build or rebuild the VM from scratch with minimal interaction from user side.  
 
-## Dependencies
+### Dependencies
 
 You must have installed the following software in your host OS:
 
@@ -14,7 +14,7 @@ You must have installed the following software in your host OS:
 -  [Git](https://git-scm.com/downloads) - Free and open source distributed version control system designed to handle everything from small to very large projects with speed and efficiency.
 
 
-## How to Start
+### How to Start
 
 Clone `emLinux` repository into your local disk and navigate to it in a terminal.
 > In Windows OS I recommend use the Git BASH instead of CMD
@@ -73,12 +73,12 @@ To delete the VM-Box and the data it contains run the following command:
 The description of all Vagrant commands are located here: [https://www.vagrantup.com/docs/cli](https://www.vagrantup.com/docs/cli/)
 
 
-## How to Customize VM-Box
+### How to Customize VM-Box
 
 The default configuration for VM is stored in `default.conf` file and is using the YAML syntax. You can edit it directly or create a local configuration file `local.conf` with customized settings.
 
 
-## FAQ
+### FAQ
 
 **Machine does't start if run `vagrant up`:**<br>
 *Sometime it takes longer time to start up the machine and vagrant finish with error. Just rerun the `vagrant up` command.*
