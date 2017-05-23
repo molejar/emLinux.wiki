@@ -1,1 +1,1 @@
-** Embedded Linux wiki, Martin Olejar **
+**Embedded Linux wiki, Martin Olejar**
