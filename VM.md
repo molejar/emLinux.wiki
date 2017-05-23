@@ -14,7 +14,7 @@ You must have installed the following software in your host OS:
 
 ### How to Start
 
-Navigate into `emLinux` root directory in a shell terminal (use the Git BASH instead of CMD in Windows OS).
+Open shell terminal and navigate into root directory with `Vagrantfile` script (use Git BASH instead of CMD in Windows OS).
 
 Install vagrant plugin for adding virtualbox guest support in Windows OS
 > Run it only first time after instaling Vagrant application
