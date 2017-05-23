@@ -16,19 +16,19 @@ You must have installed the following software in your host OS:
 
 Open shell terminal and navigate into root directory with `Vagrantfile` script (use Git BASH instead of CMD in Windows OS).
 
-Install vagrant plugin for adding VirtualBox guest support in Windows OS. Run it only first time after installing Vagrant application
+* Install vagrant plugin for adding VirtualBox guest support in Windows OS. Run it only first time after installing Vagrant application
 
 ```bash
   $ vagrant plugin install vagrant-vbguest
 ```
 
-Run the following command to bring the Vagrant virtual machine box (VM-Box) up and provision it for compiling the tools:
+* Run the following command to bring the Vagrant virtual machine box (VM-Box) up and provision it for compiling the tools:
 
 ```bash
   $ vagrant up
 ```
 
-After the virtual machine is brought up and provisioned use the following command to enter an SSH session on it:
+* After the virtual machine is brought up and provisioned use the following command to enter an SSH session on it:
 
 ```bash
   $ vagrant ssh
