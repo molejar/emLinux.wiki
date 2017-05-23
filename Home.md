@@ -1,3 +1,3 @@
 Welcome to the emLinux wiki!
 
-### !!! Under construction !!!
+### work in progress
