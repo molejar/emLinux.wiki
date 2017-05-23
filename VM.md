@@ -22,13 +22,13 @@ Install vagrant plugin for adding VirtualBox guest support in Windows OS. Run it
   $ vagrant plugin install vagrant-vbguest
 ```
 
-1. Run the following command to bring the Vagrant virtual machine box (VM-Box) up and provision it for compiling the tools:
+1. Run following command to bring the Vagrant virtual machine box (VM-Box) up and provision it for compiling the tools:
 
 ```bash
   $ vagrant up
 ```
 
-2. After the virtual machine is brought up and provisioned use the following command to enter an SSH session on it:
+2. After the virtual machine is brought up and provisioned use next command to enter an SSH session on it:
 
 ```bash
   $ vagrant ssh
