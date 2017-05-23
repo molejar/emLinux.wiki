@@ -35,7 +35,7 @@ Update the VM-Box source image if you get the message that new version have been
   $ vagrant box update
 ```
 
-If you change any VM-Box settings (e.g. changing the memory size in `default.conf` or `local.conf`) you'll need to reload the box with the following command:
+If you change any VM-Box settings (e.g. changing the memory size in `local.conf`) you'll need to reload the box with the following command:
 
 ```bash
   $ vagrant reload
