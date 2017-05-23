@@ -4,7 +4,7 @@
 
 * [[VM | VM]]
 
-* [[Commands]]
+* [[Commands | Build Commands]]
   * [[Build Toolchain | toolchain]]
   * [[Build Bootloader | bootloader]]
   * [[Build Kernel  | kernel]]
