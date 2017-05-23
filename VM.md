@@ -14,52 +14,52 @@ You must have installed the following software in your host OS:
 
 ### How to Start
 
-Navigate into `emLinux` root directory in a shell terminal. I recommend use the Git BASH instead of CMD in Windows OS.
+- Navigate into `emLinux` root directory in a shell terminal. I recommend use the Git BASH instead of CMD in Windows OS.
 
-Install vagrant plugin for adding virtualbox guest support in Windows OS
+- Install vagrant plugin for adding virtualbox guest support in Windows OS
 > Run it only first time after instaling Vagrant application
 
 ```bash
   $ vagrant plugin install vagrant-vbguest
 ```
 
-Run the following command to bring the Vagrant virtual machine box (VM-Box) up and provision it for compiling the tools:
+- Run the following command to bring the Vagrant virtual machine box (VM-Box) up and provision it for compiling the tools:
 
 ```bash
   $ vagrant up
 ```
 
-Update the VM-Box source image if you get the message that new version have been founded.
+- Update the VM-Box source image if you get the message that new version have been founded.
 
 ```bash
   $ vagrant box update
 ```
 
-If you change any VM-Box settings (e.g. changing the memory size in `default.conf` or `local.conf`) you'll need to reload the box with the following command:
+- If you change any VM-Box settings (e.g. changing the memory size in `default.conf` or `local.conf`) you'll need to reload the box with the following command:
 
 ```bash
   $ vagrant reload
 ```
 
-After the virtual machine is brought up and provisioned use the following command to enter an SSH session on it:
+- After the virtual machine is brought up and provisioned use the following command to enter an SSH session on it:
 
 ```bash
   $ vagrant ssh
 ```
 
-For exiting from SSH session just push `Ctrl+D` keys or run command:
+- For exiting from SSH session just push `Ctrl+D` keys or run command:
 
 ```bash
   $ logout
 ```
 
-For temporarily shutdown the VM-Box use the following command:
+- For temporarily shutdown the VM-Box use the following command:
 
 ```bash
   $ vagrant halt
 ```
 
-To delete the VM-Box and the data it contains run the following command:
+- To delete the VM-Box and the data it contains run the following command:
 
 ```bash
   $ vagrant destroy
