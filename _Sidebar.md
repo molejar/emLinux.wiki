@@ -4,9 +4,9 @@
 
 * [[VM | VM]]
 
-* [[Build Commands]]
-  * [[Toolchain | toolchain]]
-  * [[Bootloader | bootloader]]
-  * [[Kernel  | kernel]]
-  * [[RootFS | rootfs]]
-  * [[SDImage | sd_image]]
+* [[Commands]]
+  * [[Build Toolchain | toolchain]]
+  * [[Build Bootloader | bootloader]]
+  * [[Build Kernel  | kernel]]
+  * [[Build RootFS | rootfs]]
+  * [[Build SDImage | sd_image]]
