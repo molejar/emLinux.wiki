@@ -2,6 +2,6 @@
 
 * [[Getting started | Getting Started]]
 
-* [[VM | VM]]
-
 * [[Commands | Commands]]
+
+* [[VM | VM]]
