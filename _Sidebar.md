@@ -1,8 +1,8 @@
 * [[Home]]
 
-* [[Getting started | getting_started]]
+* [[Getting started | Getting Started]]
 
-* [[VM | embedded_linux_vm]]
+* [[VM | VM]]
 
 * [[Build Commands]]
   * [[Toolchain | toolchain]]
