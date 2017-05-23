@@ -16,8 +16,7 @@ You must have installed the following software in your host OS:
 
 Open shell terminal and navigate into root directory with `Vagrantfile` script (use Git BASH instead of CMD in Windows OS).
 
-Install vagrant plugin for adding virtualbox guest support in Windows OS
-> Run it only first time after instaling Vagrant application
+Install vagrant plugin for adding VirtualBox guest support in Windows OS. Run it only first time after installing Vagrant application
 
 ```bash
   $ vagrant plugin install vagrant-vbguest
