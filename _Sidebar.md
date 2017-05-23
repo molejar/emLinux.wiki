@@ -2,7 +2,7 @@
 
 * [[Getting started | Getting_started]]
 
-* [[VM]]
+* [[Embedded Linux VM]]
 
 * [[Commands]]
   * [[build_toolchain | Toolchain]]
