@@ -29,23 +29,13 @@ Run the following command to bring the Vagrant virtual machine box (VM-Box) up a
   $ vagrant up
 ```
 
-Update the VM-Box source image if you get the message that new version have been founded.
-
-```bash
-  $ vagrant box update
-```
-
-If you change any VM-Box settings (e.g. changing the memory size in `local.conf`) you'll need to reload the box with the following command:
-
-```bash
-  $ vagrant reload
-```
-
 After the virtual machine is brought up and provisioned use the following command to enter an SSH session on it:
 
 ```bash
   $ vagrant ssh
 ```
+
+### Other useful commands 
 
 For exiting from SSH session just push `Ctrl+D` keys or run command:
 
@@ -57,6 +47,18 @@ For temporarily shutdown the VM-Box use the following command:
 
 ```bash
   $ vagrant halt
+```
+
+Update the VM-Box source image if you get the message that new version have been founded.
+
+```bash
+  $ vagrant box update
+```
+
+If you change any VM-Box settings (e.g. changing the memory size in `local.conf`) you'll need to reload the box with the following command:
+
+```bash
+  $ vagrant reload
 ```
 
 To delete the VM-Box and the data it contains run the following command:
