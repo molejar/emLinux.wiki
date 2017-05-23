@@ -1,5 +1,3 @@
-## Embedded Linux VM
-
 Embedded Linux VM is a Virtual Machine for local embedded Linux development, build with Vagrant tool
 
 This project aims to make spinning up a simple local development environment incredibly quick and easy for i.MX platforms.
