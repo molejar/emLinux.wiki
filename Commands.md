@@ -110,7 +110,7 @@ PARAMS:
 ```
 
 <p align="center">
-  <img src="https://github.com/molejar/emLinux/blob/master/docs/images/sd_image.png" alt="2GB SD-Cart Image Format"/>
+  <img src="https://github.com/molejar/emLinux/blob/master/doc/images/sd_image.png" alt="2GB SD-Cart Image Format"/>
   <br />
   <strong>Example of SD-Card Image Format (2GB)</strong>
 </p>
