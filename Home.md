@@ -1,5 +1,5 @@
 Welcome to the emLinux wiki!
 
-* work in progress
-* jiojiop
-* iop
+* [[Getting started | Getting Started]]
+* [[Commands | Commands]]
+* [[VM | VM]]
