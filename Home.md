@@ -1,6 +1,6 @@
 Welcome to the emLinux wiki!
 
-## Content
+### Table of Contents
 * [[Getting started | Getting Started]]
 * [[Commands | Commands]]
 * [[VM | VM]]
