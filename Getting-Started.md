@@ -14,7 +14,7 @@ libraries
 </p>
 </br>
 
-NOTE: Development PC must be running Linux OS.
+>NOTE: Development PC must be running Linux OS.
 
 ## Toolchain
 
