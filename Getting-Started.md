@@ -13,4 +13,10 @@ libraries
   <img src="https://github.com/molejar/emLinux/blob/master/doc/images/emlinux_key_components.png" alt="Embedded Linux key components"/>
 </p>
 
+## Toolchain
 
+## Bootloader
+
+## Linux Kernel
+
+## Root-FS
