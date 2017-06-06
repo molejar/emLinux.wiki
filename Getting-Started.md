@@ -30,9 +30,9 @@ applications. Several C libraries are available: glibc, eglibc and
 uClibc, with different size/features.
 * **gdb**, the debugger, which allows remote debugging
 
-### Pre-compiled toolchains
+#### Pre-compiled toolchains
 
-### Existing project for generating toolchains
+#### Existing project for generating toolchains
 
 ## Bootloader
 
