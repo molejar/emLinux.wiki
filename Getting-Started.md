@@ -1,5 +1,3 @@
-### Embedded Linux system key components
-
 Every embedded Linux system needs four major components to
 work:
 * **Toolchain**, which doesn’t run on the target platform, but
@@ -14,4 +12,5 @@ libraries
 <p align="center">
   <img src="https://github.com/molejar/emLinux/blob/master/doc/images/emlinux_key_components.png" alt="Embedded Linux key components"/>
 </p>
+
 
