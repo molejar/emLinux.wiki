@@ -12,6 +12,9 @@ libraries
 <p align="center">
   <img src="https://github.com/molejar/emLinux/blob/master/doc/images/emlinux_key_components.png" alt="Embedded Linux key components"/>
 </p>
+</br>
+
+NOTE: Development PC must be running Linux OS.
 
 ## Toolchain
 
