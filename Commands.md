@@ -1,17 +1,8 @@
-This section is describing all automatization scripts from this project for embedded Linux development.  
+This section is describing the collection of bash scripts targeted for embedded Linux development. Every script is accessible as standard shell command. With argument -h or -? you can print the help for its usage. 
 
 ## build_toolchain
 
-```bash
-Usage: ./build_toolchain [options]
-
-Toolchain build script for i.MX (NXP MPU)
-
-OPTIONS:
-   -h/--help   Show this message
-   -x          Use XDialog
-   -v          Verbose
-```
+The build_toolchain command is generating the cross-compiler required for compiling bootloader and kernel images. 
 
 <br />
 
