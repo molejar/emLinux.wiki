@@ -30,12 +30,29 @@ applications. Several C libraries are available: glibc, eglibc and
 uClibc, with different size/features.
 * **gdb**, the debugger, which allows remote debugging
 
-#### Pre-compiled toolchains
+#### Pre-compiled toolchains:
+* Linux distributions cross-toolchains (Debian, Ubuntu, ...) - the easiest solution, just install it
+* [Linaro](https://releases.linaro.org/components/toolchain/binaries/latest/)
 
-#### Existing project for generating toolchains
+#### Existing project for generating toolchains:
+* [Crosstool-NG](http://crosstool-ng.github.io/) is a tool that automates the process of generating the toolchain. Allows more flexibility than pre-compiled toolchains.
+* [Buildroot]()
+* [PTXdist]()
+* [Yocto]()
 
 ## Bootloader
+The role of the bootloader is to initialize some basic hardware peripherals, load the Linux kernel image and run it. Usable open-source projects:
+
+* [U-Boot](http://www.denx.de/wiki/U-Boot) is the de-facto standard in open-source bootloaders. Available on ARM, PowerPC, MIPS, m68k, Microblaze, x86, NIOS, SuperH, Sparc. Huge hardware support available, large number of features (networking, USB, SD, etc.)
+* [BareBox](http://www.barebox.org) a newer open-source bootloader, with a cleaner design than U-Boot, but less hardware support for the moment
+
 
 ## Linux Kernel
+The Linux kernel is a core piece of the system.
+* Manage all the hardware resources: CPU, memory, I/O.
+* Provide a set of portable, architecture and hardware independent APIs to allow user space applications and libraries to use the hardware resources.
+* Handle concurrent accesses and usage of hardware resources from different applications.
+* Example: a single network interface is used by multiple user space applications through various network connections. The kernel is responsible to **multiplex** the hardware resource.
 
 ## Root-FS
+
