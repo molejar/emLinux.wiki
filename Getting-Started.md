@@ -52,7 +52,7 @@ The [Linux kernel](https://www.kernel.org/) is a core piece of the embedded syst
   Example: a single network interface is used by multiple user space applications through various network connections. The kernel is responsible to **multiplex** the hardware resource.
 
 ## Root-FS
-In a Linux system, applications, libraries, configurations and data are stored into files in a filesystem called as **rootfs**. The **rootfs** directory structure is defined by [Filesystem Hierarchy Standard (FHS)](https://en.wikipedia.org/wiki/Filesystem_Hierarchy_Standard) and is common for most Unix-like operating systems. The content of **rootfs** is specific for every [Linux distributions](https://en.wikipedia.org/wiki/Linux_distribution).
+In a Linux system, applications, libraries, configurations and data are stored into files in a filesystem called as **rootfs**. The **rootfs** directory structure is defined by [Filesystem Hierarchy Standard (FHS)](https://en.wikipedia.org/wiki/Filesystem_Hierarchy_Standard) and is common for most Unix-like operating systems. The content of **rootfs** is specific for every [Linux distributions](https://en.wikipedia.org/wiki/Linux_distribution). All favorite Linux distributions like: [Debian](https://www.debian.org/ports/arm/#about), [Ubuntu](https://www.ubuntu.com/download/server/arm), [Fedora](https://arm.fedoraproject.org) and [Arch Linux](https://archlinuxarm.org) have ports for embedded systems based on ARM platform. 
 
 #### Root-FS generators:
 * [Buildroot](https://buildroot.org) is a simple, efficient and easy-to-use tool to generate embedded Linux systems through cross-compilation.
