@@ -53,4 +53,4 @@ The [Linux kernel](https://www.kernel.org/) is a core piece of the embedded syst
   Example: a single network interface is used by multiple user space applications through various network connections. The kernel is responsible to **multiplex** the hardware resource.
 
 ## Root-FS
-
+The root file-system generally contains all files needed for the system to work properly.
