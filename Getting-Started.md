@@ -31,7 +31,7 @@ uClibc, with different size/features.
 * **gdb**, the debugger, which allows remote debugging
 
 #### Pre-compiled toolchains:
-* Debian, Ubuntu and other Linux distributions embedded cross-toolchain (the easiest solution for usage)
+* [Debian](https://wiki.debian.org/CrossToolchains), Ubuntu and other Linux distributions embedded cross-toolchain (the easiest solution for usage)
 * [Linaro](https://releases.linaro.org/components/toolchain/binaries/latest/) provides monthly GCC source archive snapshots of the current Linaro GCC release branch, as well as quarterly releases of pre-built Linaro GNU cross-toolchain binary archives.
 
 #### Toolchain generators:
@@ -53,4 +53,4 @@ The [Linux kernel](https://www.kernel.org/) is a core piece of the embedded syst
   Example: a single network interface is used by multiple user space applications through various network connections. The kernel is responsible to **multiplex** the hardware resource.
 
 ## Root-FS
-In a Linux system, applications, libraries, configuration and data are stored into files in a filesystem called as **rootfs**.
+In a Linux system, applications, libraries, configurations and data are stored into files in a filesystem called as **rootfs**.
