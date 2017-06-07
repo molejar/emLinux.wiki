@@ -53,3 +53,6 @@ The [Linux kernel](https://www.kernel.org/) is a core piece of the embedded syst
 
 ## Root-FS
 In a Linux system, applications, libraries, configurations and data are stored into files in a filesystem called as **rootfs**. The **rootfs** directory structure is defined by [Filesystem Hierarchy Standard (FHS)](https://en.wikipedia.org/wiki/Filesystem_Hierarchy_Standard) and is common for most Unix-like operating systems. The content of **rootfs** is specific for every [Linux distributions](https://en.wikipedia.org/wiki/Linux_distribution).
+
+#### Root-FS generators:
+* [Buildroot](https://buildroot.org/) is a simple, efficient and easy-to-use tool to generate embedded Linux systems through cross-compilation.
