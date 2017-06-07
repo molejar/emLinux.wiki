@@ -1,4 +1,4 @@
-## Build Toolchain
+## build_toolchain
 
 ```bash
 Usage: ./build_toolchain [options]
@@ -13,7 +13,7 @@ OPTIONS:
 
 <br />
 
-## Build Bootloader
+## build_uboot
 
 ```bash
 Usage: ./build_uboot [options] [params]
@@ -37,7 +37,7 @@ PARAMS:
 
 <br />
 
-## Build Linux Kernel
+## build_kernel
 
 ```bash
 Usage: ./build_kernel [options] [params]
@@ -65,7 +65,7 @@ PARAMS:
 
 <br />
 
-## Build RootFS
+## build_rootfs
 
 ```bash
 Usage: ./build_rootfs [options] [params]
@@ -86,7 +86,7 @@ PARAMS:
 
 <br />
 
-## Build SD Card Image
+## build_image
 
 ```bash
 Usage: ./build_image [options] [params]
