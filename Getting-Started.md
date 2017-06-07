@@ -14,7 +14,7 @@ libraries
 </p>
 </br>
 
->Development PC must be running Linux OS.
+>Development PC must be running Linux OS, therefore in Windows OS we are using virtual machine with Linux OS.
 
 ## Toolchain
 
