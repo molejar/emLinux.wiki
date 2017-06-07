@@ -31,7 +31,7 @@ uClibc, with different size/features.
 * **gdb**, the debugger, which allows remote debugging
 
 #### Pre-compiled toolchains:
-* Linux distributions cross-toolchains (Debian, Ubuntu, ...) - the easiest solution, just install it
+* Debian, Ubuntu and other Linux distributions embedded cross-toolchains (the easiest solution for usage)
 * [Linaro](https://releases.linaro.org/components/toolchain/binaries/latest/)
 
 #### Existing project for generating toolchains:
@@ -48,7 +48,7 @@ The role of the bootloader is to initialize some basic hardware peripherals, loa
 
 
 ## Linux Kernel
-The Linux kernel is a core piece of the system.
+The Linux kernel is a core piece of the embedded system.
 * Manage all the hardware resources: CPU, memory, I/O.
 * Provide a set of portable, architecture and hardware independent APIs to allow user space applications and libraries to use the hardware resources.
 * Handle concurrent accesses and usage of hardware resources from different applications.
