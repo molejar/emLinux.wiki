@@ -37,7 +37,7 @@ PARAMS:
 
 <br />
 
-## Build Linux Kernel:
+## Build Linux Kernel
 
 ```bash
 Usage: ./build_kernel [options] [params]
