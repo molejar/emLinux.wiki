@@ -34,7 +34,7 @@ uClibc, with different size/features.
 * Debian, Ubuntu and other Linux distributions embedded cross-toolchains (the easiest solution for usage)
 * [Linaro](https://releases.linaro.org/components/toolchain/binaries/latest/)
 
-#### Existing project for generating toolchains:
+#### Toolchain generators:
 * [Crosstool-NG](http://crosstool-ng.github.io/) is a tool that automates the process of generating the toolchain. Allows more flexibility than pre-compiled toolchains.
 * [Buildroot](https://buildroot.org/)
 * [PTXdist](http://www.pengutronix.de/software/ptxdist/index_en.html)
