@@ -1,5 +1,4 @@
-Every embedded Linux system needs four major components to
-work:
+Every embedded Linux system consist from four major components:
 * **Toolchain**, which doesn’t run on the target platform, but
 allows to generate code for the target from a development
 machine.
