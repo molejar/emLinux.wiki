@@ -36,9 +36,7 @@ uClibc, with different size/features.
 
 #### Toolchain generators:
 * [Crosstool-NG](http://crosstool-ng.github.io/) is a tool that automates the process of generating the toolchain. Allows more flexibility than pre-compiled toolchains.
-* [Buildroot](https://buildroot.org/)
-* [PTXdist](http://www.pengutronix.de/software/ptxdist/index_en.html)
-* [Yocto](https://www.yoctoproject.org/)
+* [Buildroot](https://buildroot.org/), [PTXdist](http://www.pengutronix.de/software/ptxdist/index_en.html), [Yocto](https://www.yoctoproject.org/), ...
 
 ## Bootloader
 The role of the bootloader is to initialize some basic hardware peripherals, load the Linux kernel image and run it. Existing open-source projects:
