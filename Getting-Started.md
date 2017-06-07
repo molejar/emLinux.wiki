@@ -46,7 +46,7 @@ The role of the bootloader is to initialize some basic hardware peripherals, loa
 
 
 ## Linux Kernel
-The Linux kernel is a core piece of the embedded system.
+The [Linux kernel](https://www.kernel.org/) is a core piece of the embedded system.
 * Manage all the hardware resources: CPU, memory, I/O.
 * Provide a set of portable, architecture and hardware independent APIs to allow user space applications and libraries to use the hardware resources.
 * Handle concurrent accesses and usage of hardware resources from different applications.
