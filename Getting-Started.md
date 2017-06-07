@@ -41,7 +41,7 @@ uClibc, with different size/features.
 * [Yocto]()
 
 ## Bootloader
-The role of the bootloader is to initialize some basic hardware peripherals, load the Linux kernel image and run it. Usable open-source projects:
+The role of the bootloader is to initialize some basic hardware peripherals, load the Linux kernel image and run it. Existing open-source projects:
 
 * [U-Boot](http://www.denx.de/wiki/U-Boot) is the de-facto standard in open-source bootloaders. Available on ARM, PowerPC, MIPS, m68k, Microblaze, x86, NIOS, SuperH, Sparc. Huge hardware support available, large number of features (networking, USB, SD, etc.)
 * [BareBox](http://www.barebox.org) a newer open-source bootloader, with a cleaner design than U-Boot, but less hardware support for the moment
