@@ -31,7 +31,7 @@ uClibc, with different size/features.
 * **gdb**, the debugger, which allows remote debugging
 
 #### Pre-compiled toolchains:
-* Debian, Ubuntu and other Linux distributions embedded cross-toolchains (the easiest solution for usage)
+* Debian, Ubuntu and other Linux distributions embedded cross-toolchain (the easiest solution for usage)
 * [Linaro](https://releases.linaro.org/components/toolchain/binaries/latest/)
 
 #### Toolchain generators:
