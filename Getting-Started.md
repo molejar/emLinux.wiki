@@ -52,4 +52,4 @@ The [Linux kernel](https://www.kernel.org/) is a core piece of the embedded syst
   Example: a single network interface is used by multiple user space applications through various network connections. The kernel is responsible to **multiplex** the hardware resource.
 
 ## Root-FS
-In a Linux system, applications, libraries, configurations and data are stored into files in a filesystem called as **rootfs**.
+In a Linux system, applications, libraries, configurations and data are stored into files in a filesystem called as **rootfs**. The rootfs structure is defined by [Filesystem Hierarchy Standard (FHS)](https://en.wikipedia.org/wiki/Filesystem_Hierarchy_Standard) and is coomon for all Unix-like operating systems.
