@@ -1,3 +1,5 @@
+This section is describing all automatization scripts from this project for embedded Linux development.  
+
 ## build_toolchain
 
 ```bash
