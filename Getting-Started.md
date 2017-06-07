@@ -32,14 +32,14 @@ uClibc, with different size/features.
 
 #### Pre-compiled toolchains:
 * Debian, Ubuntu and other Linux distributions embedded cross-toolchain (the easiest solution for usage)
-* [Linaro](https://releases.linaro.org/components/toolchain/binaries/latest/)
+* [Linaro](https://releases.linaro.org/components/toolchain/binaries/latest/) provides monthly GCC source archive snapshots of the current Linaro GCC release branch, as well as quarterly releases of pre-built Linaro GNU cross-toolchain binary archives.
 
 #### Toolchain generators:
 * [Crosstool-NG](http://crosstool-ng.github.io/) is a tool that automates the process of generating the toolchain. Allows more flexibility than pre-compiled toolchains.
 * [Buildroot](https://buildroot.org/), [PTXdist](http://www.pengutronix.de/software/ptxdist/index_en.html), [Yocto](https://www.yoctoproject.org/), ...
 
 ## Bootloader
-The role of the bootloader is to initialize some basic hardware peripherals, load the Linux kernel image and run it. Existing open-source projects:
+Main role of the bootloader is to initialize some basic hardware peripherals, load the Linux kernel image and run it. For embedded systems today exist two open-source projects:
 
 * [U-Boot](http://www.denx.de/wiki/U-Boot) is the de-facto standard in open-source bootloaders. Available on ARM, PowerPC, MIPS, m68k, Microblaze, x86, NIOS, SuperH, Sparc. Huge hardware support available, large number of features (networking, USB, SD, etc.)
 * [BareBox](http://www.barebox.org) a newer open-source bootloader, with a cleaner design than U-Boot, but less hardware support for the moment
@@ -53,4 +53,4 @@ The [Linux kernel](https://www.kernel.org/) is a core piece of the embedded syst
   Example: a single network interface is used by multiple user space applications through various network connections. The kernel is responsible to **multiplex** the hardware resource.
 
 ## Root-FS
-The root file-system generally contains all files needed for the system to work properly.
+In a Linux system, applications, libraries, configuration and data are stored into files in a filesystem called as **rootfs**.
