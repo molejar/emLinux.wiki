@@ -65,6 +65,36 @@ The `build_rootfs` command generate the Debian or Ubuntu based Root-FS for selec
 
 For copy additional files into Root-FS use `mydata` directory inside the working directory
 
+#### *Example: How to generate Debian Jessie rootfs for i.MX7D SABRE board*
+```sh
+  $ mkdir rootfs && cd rootfs
+  $ 
+  $ sudo build_rootfs
+  $ ...
+  $ ------------------------------------------------------------
+  $ Select Board 
+  $ ------------------------------------------------------------
+  $ ...
+  $  12) imx7d-sdb
+  $
+  $  x) Exit
+  $ ------------------------------------------------------------
+  $ Enter: 12
+  $
+  $ ------------------------------------------------------------
+  $ Select Distribution 
+  $ ------------------------------------------------------------
+  $ 0) debian-jessie
+  $ ...
+  $ x) Exit
+  $ ------------------------------------------------------------
+  $ Enter: 0
+  $
+  $ ==> Installing debian into /home/rootfs/temp
+  $ I: Retrieving InRelease 
+  $ ...
+```
+
 ## build_image
 
 The `build_image` command generate the SD-Card image from U-Boot, Kernel and RootFS.
@@ -84,9 +114,9 @@ The `build_image` command generate the SD-Card image from U-Boot, Kernel and Roo
   <img src="https://github.com/molejar/emLinux/blob/master/doc/images/sd_image.png" alt="2GB SD-Cart Image Format"/>
 </p>
 
-#### Example-1: Create SD-Card image
+#### *Example: How to create SD-Card image for i.MX7D SABRE board*
 ```sh
-  $ mkdir sdimage && cd sdimage
+  $ mkdir imx7d_image && cd imx7d_image
   $ 
   $ build_image -i
   $
@@ -96,9 +126,10 @@ The `build_image` command generate the SD-Card image from U-Boot, Kernel and Roo
   $ cp -R ../kernel/build/imx7d-sdb/lib rootfs/mydata
   $ cp ../rootfs/debian_jessie_imx_rootfs.tar.gz rootfs
   $
-  $ sudo build_image 
+  $ sudo build_image -f 1000 -c
 ```
 
-#### Example-2: Extract SD-Card image
+#### *Example: How to extract SD-Card image*
 ```sh
+  $ sudo build_image -e sdcard.img
 ```
