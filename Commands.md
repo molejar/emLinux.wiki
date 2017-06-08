@@ -1,11 +1,9 @@
-This section is describing the collection of bash scripts targeted for embedded Linux development. Every script is from user side accessible as standard shell command with an optional arguments.
-
-#### Common arguments usable with all commands:
+This section is describing the collection of bash scripts targeted for embedded Linux development. Every script is from user side accessible as standard shell command with an optional arguments. The common arguments are:
 * **-h/--help** &emsp;Show help message for command usage
 * **-x** &emsp;&emsp;&emsp;&emsp;Use XDialog instead of cli for wizard
 * **-v** &emsp;&emsp;&emsp;&emsp;Verbose (print debug info)
 
-Thanks to intuitive wizard used in this scripts are all commands user friendly and self documented.
+Thanks to intuitive wizard used in this scripts are all commands user friendly.
 
 ## build_toolchain
 
@@ -79,6 +77,25 @@ The `build_image` command generate the SD-Card image from U-Boot, Kernel and Roo
 * **-s/--sfatp** &emsp;Set FAT16 partition size in MB (default: 20)
 * **-f/--sfree** &emsp;Set RootFS free space in MB (default: 200)
 * **-c** &emsp;&emsp;&emsp;&emsp;Comress SD image: zip or gzip (default: zip)
+
+#### Example-1: Create SD-Card image
+```sh
+  $ mkdir sdimage && cd sdimage
+  $ 
+  $ build_image -i
+  $
+  $ cp ../uboot/build/imx7sabresd/u-boot.imx uboot
+  $ cp ../kernel/build/imx7d-sdb/zImage kernel
+  $ cp ../kernel/build/imx7d-sdb/imx7d-sdb.dtb kernel
+  $ cp -R ../kernel/build/imx7d-sdb/lib rootfs/mydata
+  $ cp ../rootfs/debian_jessie_imx_rootfs.tar.gz rootfs
+  $
+  $ sudo build_image 
+```
+
+#### Example-2: Extract SD-Card image
+```sh
+```
 
 #### Example of SD-Card Image Format (2GB)
 
