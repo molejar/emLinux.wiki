@@ -88,7 +88,7 @@ The `build_image` command generate the SD-Card image from U-Boot, Kernel + DTB a
 * **-f/--sfree** &emsp;Set RootFS free space in MB (default: 200)
 * **-c** &emsp;&emsp;&emsp;&emsp;Comress SD image: zip or gzip (default: zip)
 
-####Example of SD-Card Image Format (2GB)
+#### Example of SD-Card Image Format (2GB)
 
 <p align="center">
   <img src="https://github.com/molejar/emLinux/blob/master/doc/images/sd_image.png" alt="2GB SD-Cart Image Format"/>
