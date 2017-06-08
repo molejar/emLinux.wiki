@@ -18,8 +18,6 @@ The `build_toolchain` command is managing the install procedure of cross-compile
 
 >As default select `Debian` and `gcc-arm-none-eabi`
 
-<br />
-
 ## build_uboot
 
 The `build_uboot` command compile the U-Boot image for selected i.MX board. When executing for the first time in a new directory, you will need to select the source repository. NXP is covering the first two repositories (**internal - private** and **external - public**). The last repository is covered by the NXP community. After cloning of the selected repository into your disk you will be asked to select a working branch from all existing branches in this repository. You need to know which branch contains sources that you want. In the next step you can select the target board for which the U-Boot image will be compiled. The last step is compilation itself. If compilation finishes successfully, the created image will be locate in `build/<board_name>` directory. 
@@ -37,7 +35,6 @@ For applying own patches, configs or sources use `mydata` directory inside the w
 * **mydata/patch** - here put your patches which will be applied to cloned u-boot sources
 * **mydata/source** - here put your sources which will be copied into u-boot sources
 
-<br />
 
 ## build_kernel
 
@@ -57,9 +54,6 @@ The `build_kernel` command compile the Linux Kernel image and Device Tree Blob (
 For applying own patches, configs or sources use `mydata` directory similar way as in `build_uboot` command
 
 
-
-<br />
-
 ## build_rootfs
 
 The `build_rootfs` command generate Debian or Ubuntu based Root-FS for i.MX board.
@@ -73,7 +67,6 @@ The `build_rootfs` command generate Debian or Ubuntu based Root-FS for i.MX boar
 
 For copy additional files into Root-FS use `mydata` directory inside the working directory
 
-<br />
 
 ## build_image
 
