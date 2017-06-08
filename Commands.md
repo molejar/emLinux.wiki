@@ -1,13 +1,15 @@
-This section is describing the collection of bash scripts targeted for embedded Linux development. Every script is from user side accessible as standard shell command with optional arguments. Thanks to intuitive wizard used in this scripts are all commands user friendly and self documented.
+This section is describing the collection of bash scripts targeted for embedded Linux development. Every script is from user side accessible as standard shell command with an optional arguments.
 
-#### Common arguments:
-* **-h/--help**   Show help message for command usage
-* **-x**          Use XDialog instead of cli for wizard
-* **-v**          Verbose (print debug info)
+#### Common arguments usable with all commands:
+* **-h/--help**   ~Show help message for command usage
+* **-x**          ~Use XDialog instead of cli for wizard
+* **-v**          ~Verbose (print debug info)
+
+Thanks to intuitive wizard used in this scripts are all commands user friendly and self documented.
 
 ## build_toolchain
 
-The build_toolchain command is generating the cross-compiler used for compiling bootloader and kernel images. 
+The `build_toolchain` command is preparing the cross-compiler needed for build bootloader (U-Boot or Barebox) and kernel images. 
 
 <br />
 
