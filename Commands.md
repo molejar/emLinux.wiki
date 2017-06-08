@@ -23,11 +23,11 @@ The `build_toolchain` command is managing the install procedure of cross-compile
 The `build_uboot` command compile the U-Boot image for selected i.MX board. When executing for the first time in a new directory, you will need to select the source repository. NXP is covering the first two repositories (**internal - private** and **external - public**). The last repository is covered by the NXP community. After cloning of the selected repository into your disk you will be asked to select a working branch from all existing branches in this repository. You need to know which branch contains sources that you want. In the next step you can select the target board for which the U-Boot image will be compiled. The last step is compilation itself. If compilation finishes successfully, the created image will be locate in `build/<board_name>` directory. 
 
 #### Extra arguments for `build_uboot` command:
-* **-u/--updt** &emsp;Clean sources and update your local branch. Also remove the configurations
+* **-u/--updt**  &emsp;Clean sources and update your local branch. Also remove the configurations
 * **-c/--clean** &emsp;Just clean sources (remove all uncommitted changes)
 * **-p/--patch** &emsp;Create patch from working sources if compilation finish successful
-* **-m/--mcfg** &emsp;Run menuconfig
-* **-s/--surl** &emsp;&emsp;Set external GitRepo URL for U-Boot sources (optional)
+* **-m/--mcfg**  &emsp;Run menuconfig
+* **-s/--surl**  &emsp;&emsp;Set external GitRepo URL for U-Boot sources (optional)
 * **-t/--btool** &emsp;Set the path for external toolchain (optional)
 
 For applying own patches, configs or sources use `mydata` directory inside the working directory:
@@ -38,17 +38,17 @@ For applying own patches, configs or sources use `mydata` directory inside the w
 
 ## build_kernel
 
-The `build_kernel` command compile the Linux Kernel image and Device Tree Blob (*.dtb) for selected i.MX board. When executing for the first time in a new directory you will need to select the source repository and working branch as in the build_uboot command. Selection of the target/board for which you want create the image is also similar.
+The `build_kernel` command compile the Linux Kernel image, modules and Device Tree Blob (*.dtb) for selected i.MX board. Its usage is similar like in `build_uboot` command. 
 
 #### Extra arguments for `build_kernel` command:
-* **-u/--updt** &emsp;Clean sources and update your local branch. Also remove the configurations
+* **-u/--updt**  &emsp;Clean sources and update your local branch. Also remove the configurations
 * **-c/--clean** &emsp;Just clean sources (remove all uncommitted changes)
 * **-p/--patch** &emsp;Create patch from working sources if compilation finish successful
-* **-z/--zip** &emsp;&emsp;Compress build data into zip archive
-* **-m/--mcfg** &emsp;Run menuconfig
-* **-i/--img** &emsp;&emsp;Set Image Type (Image, uImage or zImage <default>)
+* **-z/--zip**   &emsp;&emsp;Compress build data into zip archive
+* **-m/--mcfg**  &emsp;Run menuconfig
+* **-i/--img**   &emsp;&emsp;Set Image Type (Image, uImage or zImage <default>)
 * **-a/--laddr** &emsp;Set target LOADADDR as "0x........" (optional)
-* **-s/--surl** &emsp;&emsp;Set external GitRepo URL for U-Boot sources (optional)
+* **-s/--surl**  &emsp;&emsp;Set external GitRepo URL for U-Boot sources (optional)
 * **-t/--btool** &emsp;Set the path for external toolchain (optional)
 
 For applying own patches, configs or sources use `mydata` directory similar way as in `build_uboot` command
@@ -56,9 +56,9 @@ For applying own patches, configs or sources use `mydata` directory similar way 
 
 ## build_rootfs
 
-The `build_rootfs` command generate Debian or Ubuntu based Root-FS for selected i.MX board.
+The `build_rootfs` command generate the Debian or Ubuntu based Root-FS for selected i.MX board.
 
->This command must be run with ROOT privileges `sudo build_rootfs`.
+>This command must be run with **root** privileges: **sudo build_rootfs**.
 
 #### Extra arguments for `build_rootfs` command:
 * **-i** &emsp;Create initial config and exit
@@ -67,14 +67,13 @@ The `build_rootfs` command generate Debian or Ubuntu based Root-FS for selected 
 
 For copy additional files into Root-FS use `mydata` directory inside the working directory
 
-
 ## build_image
 
-The `build_image` command generate the SD-Card image from U-Boot, Kernel + DTB and RootFS.
+The `build_image` command generate the SD-Card image from U-Boot, Kernel and RootFS.
 
->This command must be run with ROOT privileges `sudo build_image`.
+>This command must be run with **root** privileges: **sudo build_image**.
 
-#### Extra arguments for `build_rootfs` command:
+#### Extra arguments for `build_image` command:
 * **-i/--init** &emsp;Create required dirs and exit
 * **-e/--extr** &emsp;Extract SD Card Image <path to image>
 * **-s/--sfatp** &emsp;Set FAT16 partition size in MB (default: 20)
