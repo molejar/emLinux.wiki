@@ -56,7 +56,7 @@ For applying own patches, configs or sources use `mydata` directory similar way 
 
 ## build_rootfs
 
-The `build_rootfs` command generate Debian or Ubuntu based Root-FS for i.MX board.
+The `build_rootfs` command generate Debian or Ubuntu based Root-FS for selected i.MX board.
 
 >This command must be run with ROOT privileges `sudo build_rootfs`.
 
