@@ -22,104 +22,74 @@ The `build_toolchain` command is managing the install procedure of cross-compile
 
 ## build_uboot
 
-The `build_uboot` command compile the U-Boot image from selected repository for specified board. 
+The `build_uboot` command compile the U-Boot image for selected i.MX board. When executing for the first time in a new directory, you will need to select the source repository. NXP is covering the first two repositories (**internal - private** and **external - public**). The last repository is covered by the NXP community. After cloning of the selected repository into your disk you will be asked to select a working branch from all existing branches in this repository. You need to know which branch contains sources that you want. In the next step you can select the target board for which the U-Boot image will be compiled. The last step is compilation itself. If compilation finishes successfully, the created image will be locate in `build/<board_name>` directory. 
 
-```bash
-Usage: ./build_uboot [options] [params]
+#### Extra arguments for `build_uboot` command:
+* **-u/--updt** &emsp;Clean sources and update your local branch. Also remove the configurations
+* **-c/--clean** &emsp;Just clean sources (remove all uncommitted changes)
+* **-p/--patch** &emsp;Create patch from working sources if compilation finish successful
+* **-m/--mcfg** &emsp;Run menuconfig
+* **-s/--surl** &emsp;&emsp;Set external GitRepo URL for U-Boot sources (optional)
+* **-t/--btool** &emsp;Set the path for external toolchain (optional)
 
-U-Boot build script for i.MX (NXP MPU)
-   - use "mydata" dir for own data like patches, configs and sources
-
-OPTIONS:
-   -h/--help   Show this message
-   -u/--updt   Clean sources and update local branch
-   -c/--clean  Clean sources (remove all uncomited changes)
-   -p/--patch  Create patch from working sources
-   -m/--mcfg   Run menuconfig
-   -x          Use XDialog
-   -v          Verbose (print debug info)
-
-PARAMS:
-   -s/--surl   Set GitRepo URL for U-Boot SRC (optional)
-   -t/--btool  Set path for external toolchain (optional)
-```
+For applying own patches, configs or sources use `mydata` directory inside the working directory:
+* **mydata/config** - here put your configs usable for cloned u-boot sources
+* **mydata/patch** - here put your patches which will be applied to cloned u-boot sources
+* **mydata/source** - here put your sources which will be copied into u-boot sources
 
 <br />
 
 ## build_kernel
 
-```bash
-Usage: ./build_kernel [options] [params]
+The `build_kernel` command compile the Linux Kernel image and Device Tree Blob (*.dtb) for selected i.MX board. When executing for the first time in a new directory you will need to select the source repository and working branch as in the build_uboot command. Selection of the target/board for which you want create the image is also similar.
 
-Linux Kernel build script for i.MX (NXP MPU)
-   - use "mydata" dir for own patches, configs and sources
+#### Extra arguments for `build_kernel` command:
+* **-u/--updt** &emsp;Clean sources and update your local branch. Also remove the configurations
+* **-c/--clean** &emsp;Just clean sources (remove all uncommitted changes)
+* **-p/--patch** &emsp;Create patch from working sources if compilation finish successful
+* **-z/--zip** &emsp;&emsp;Compress build data into zip archive
+* **-m/--mcfg** &emsp;Run menuconfig
+* **-i/--img** &emsp;&emsp;Set Image Type (Image, uImage or zImage <default>)
+* **-a/--laddr** &emsp;Set target LOADADDR as "0x........" (optional)
+* **-s/--surl** &emsp;&emsp;Set external GitRepo URL for U-Boot sources (optional)
+* **-t/--btool** &emsp;Set the path for external toolchain (optional)
 
-OPTIONS:
-   -h/--help   Show this message
-   -u/--updt   Clear sources and update local branch
-   -c/--clean  Clean sources (remove all uncomited changes)
-   -p/--patch  Create patch from working sources
-   -z/--zip    Compress build data into zip archive
-   -m/--mcfg   Run menuconfig
-   -f          Include firmwares
-   -x          Use XDialog
-   -v          Verbose (print debug info)
+For applying own patches, configs or sources use `mydata` directory similar way as in `build_uboot` command
 
-PARAMS:
-   -i/--img    Set Image Type (Image, uImage or zImage <default>)
-   -s/--surl   Set GitRepo URL for Linux SRC (optional)
-   -t/--btool  Set path for external toolchain (optional)
-   -a/--laddr  Set target LOADADDR as "0x........" (optional)
-```
+
 
 <br />
 
 ## build_rootfs
 
-```bash
-Usage: ./build_rootfs [options] [params]
+The `build_rootfs` command generate Debian or Ubuntu based Root-FS for i.MX board.
 
-RootFS creator script for i.MX (NXP MPU)
-  - use "mydata" dir for aditional files
+>This command must be run with ROOT privileges `sudo build_rootfs`.
 
-OPTIONS:
-   -h/--help   Show this message
-   -i          Create initial config and exit
-   -n          New build, ignore initial config
-   -x          Use XDialog
-   -v          Verbose
+#### Extra arguments for `build_rootfs` command:
+* **-i** &emsp;Create initial config and exit
+* **-n** &emsp;New build, ignore initial config
+* **-o** &emsp;Extract rootfs into specified directory
 
-PARAMS:
-   -o/--out    Extract rootfs into specified directory
-```
+For copy additional files into Root-FS use `mydata` directory inside the working directory
 
 <br />
 
 ## build_image
 
-```bash
-Usage: ./build_image [options] [params]
+The `build_image` command generate the SD-Card image from U-Boot, Kernel + DTB and RootFS.
 
-SDCard image creator script for i.MX (NXP MPU)
-  - use "uboot"  dir for bootloader image and env
-  - use "kernel" dir for kernel image and *.dtb files
-  - use "rootfs" dir for rootfs pkgs or rawdata
+>This command must be run with ROOT privileges `sudo build_image`.
 
-OPTIONS:
-   -h/--help   Show this message
-   -i/--init   Create required dirs and exit
-   -e/--extr   Extract SD Card Image <path to image>
-   -c          Comress SD image: zip or gzip (default: zip)
-   -x          Use XDialog
-   -v          Verbose
+#### Extra arguments for `build_rootfs` command:
+* **-i/--init** &emsp;Create required dirs and exit
+* **-e/--extr** &emsp;Extract SD Card Image <path to image>
+* **-s/--sfatp** &emsp;Set FAT16 partition size in MB (default: 20)
+* **-f/--sfree** &emsp;Set RootFS free space in MB (default: 200)
+* **-c** &emsp;&emsp;&emsp;&emsp;Comress SD image: zip or gzip (default: zip)
 
-PARAMS:
-   -s/--sfatp  Set FAT16 partition size in MB (default: 20)
-   -f/--sfree  Set RootFS free space in MB (default: 200)
-```
+####Example of SD-Card Image Format (2GB)
 
 <p align="center">
   <img src="https://github.com/molejar/emLinux/blob/master/doc/images/sd_image.png" alt="2GB SD-Cart Image Format"/>
-  <br />
-  <strong>Example of SD-Card Image Format (2GB)</strong>
 </p>
