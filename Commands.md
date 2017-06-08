@@ -1,9 +1,9 @@
 This section is describing the collection of bash scripts targeted for embedded Linux development. Every script is from user side accessible as standard shell command with an optional arguments.
 
 #### Common arguments usable with all commands:
-* **-h/--help**   ~Show help message for command usage
-* **-x**          ~Use XDialog instead of cli for wizard
-* **-v**          ~Verbose (print debug info)
+* **-h/--help** | Show help message for command usage
+* **-x**        | Use XDialog instead of cli for wizard
+* **-v**        | Verbose (print debug info)
 
 Thanks to intuitive wizard used in this scripts are all commands user friendly and self documented.
 
