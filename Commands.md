@@ -1,19 +1,28 @@
 This section is describing the collection of bash scripts targeted for embedded Linux development. Every script is from user side accessible as standard shell command with an optional arguments.
 
 #### Common arguments usable with all commands:
-* **-h/--help** | Show help message for command usage
-* **-x**        | Use XDialog instead of cli for wizard
-* **-v**        | Verbose (print debug info)
+* **-h/--help** &emsp;Show help message for command usage
+* **-x** &emsp;&emsp;&emsp;&emsp;Use XDialog instead of cli for wizard
+* **-v** &emsp;&emsp;&emsp;&emsp;Verbose (print debug info)
 
 Thanks to intuitive wizard used in this scripts are all commands user friendly and self documented.
 
 ## build_toolchain
 
-The `build_toolchain` command is preparing the cross-compiler needed for build bootloader (U-Boot or Barebox) and kernel images. 
+The `build_toolchain` command is managing the install procedure of cross-compiler needed for building bootloader (U-Boot or Barebox) and kernel images.
+
+#### Supported Compilations:
+* [Debian](https://wiki.debian.org/CrossToolchains) pre-compiled cross-toolchains (*gcc-arm-none-eabi, gcc-arm-linux-gnueabi, gcc-arm-linux-gnueabihf*)
+* [Linaro](https://releases.linaro.org/components/toolchain/binaries/latest/) pre-compiled cross-toolchains (*gcc-arm-eabi, gcc-arm-linux-gnueabi, gcc-arm-linux-gnueabihf*)
+* Custom compilation of cross-toolchains with [Crostool-NG](http://crosstool-ng.github.io/)
+
+>As default select `Debian` and `gcc-arm-none-eabi`
 
 <br />
 
 ## build_uboot
+
+The `build_uboot` command compile the U-Boot image from selected repository for specified board. 
 
 ```bash
 Usage: ./build_uboot [options] [params]
