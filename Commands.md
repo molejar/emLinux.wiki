@@ -3,16 +3,16 @@ This section is describing the collection of bash scripts targeted for embedded 
 * **-x** &emsp;&emsp;&emsp;&emsp;Use XDialog instead of cli for wizard
 * **-v** &emsp;&emsp;&emsp;&emsp;Verbose (print debug info)
 
-Thanks to intuitive wizard used in this scripts are all commands user friendly.
+The usage of all commands is user friendly thanks to clear and intuitive selection wizard.
 
 ## build_toolchain
 
 The `build_toolchain` command is managing the install procedure of cross-compiler needed for building bootloader (U-Boot or Barebox) and kernel images.
 
 #### Supported Compilations:
-* [Debian](https://wiki.debian.org/CrossToolchains) pre-compiled cross-toolchains (*gcc-arm-none-eabi, gcc-arm-linux-gnueabi, gcc-arm-linux-gnueabihf*)
-* [Linaro](https://releases.linaro.org/components/toolchain/binaries/latest/) pre-compiled cross-toolchains (*gcc-arm-eabi, gcc-arm-linux-gnueabi, gcc-arm-linux-gnueabihf*)
-* Custom compilation of cross-toolchains with [Crostool-NG](http://crosstool-ng.github.io/)
+* [Debian](https://wiki.debian.org/CrossToolchains) - *gcc-arm-none-eabi, gcc-arm-linux-gnueabi, gcc-arm-linux-gnueabihf*
+* [Linaro](https://releases.linaro.org/components/toolchain/binaries/latest/) - *gcc-arm-eabi, gcc-arm-linux-gnueabi, gcc-arm-linux-gnueabihf*
+* [Crostool-NG](http://crosstool-ng.github.io/) - *custom build*
 
 >As default select `Debian` and `gcc-arm-none-eabi`
 
@@ -33,6 +33,13 @@ For applying own patches, configs or sources use `mydata` directory inside the w
 * **mydata/patch** - here put your patches which will be applied to cloned u-boot sources
 * **mydata/source** - here put your sources which will be copied into u-boot sources
 
+#### *Example: How to build U-Boot for i.MX7D SABRE board*
+```sh
+  $ mkdir uboot && cd uboot
+  $ 
+  $ build_uboot
+  $ ...
+```
 
 ## build_kernel
 
@@ -51,6 +58,13 @@ The `build_kernel` command compile the Linux Kernel image, modules and Device Tr
 
 For applying own patches, configs or sources use `mydata` directory similar way as in `build_uboot` command
 
+#### *Example: How to build Linux kernel for i.MX7D SABRE board*
+```sh
+  $ mkdir kernel && cd kernel
+  $ 
+  $ build_kernel
+  $ ...
+```
 
 ## build_rootfs
 
