@@ -18,12 +18,12 @@ The `build_toolchain` command is managing the install procedure of cross-compile
 
 ## build_uboot
 
-The `build_uboot` command compile the U-Boot image for selected i.MX board. When executing for the first time in a new directory, you will need to select the source repository. NXP is covering the first two repositories (**internal - private** and **external - public**). The last repository is covered by the NXP community. After cloning of the selected repository into your disk you will be asked to select a working branch from all existing branches in this repository. You need to know which branch contains sources that you want. In the next step you can select the target board for which the U-Boot image will be compiled. The last step is compilation itself. If compilation finishes successfully, the created image will be locate in `build/<board_name>` directory. 
+The `build_uboot` command compiles the U-Boot image for selected i.MX board. When executing for the first time in a new directory, you will need to select the source repository. NXP is covering the first two repositories (**internal - private** and **external - public**). The last repository is covered by the NXP community. After cloning of the selected repository into your disk you will be asked to select a working branch from all existing branches in this repository. You need to know which branch contains sources that you want. In the next step you can select the target board for which the U-Boot image will be compiled. The last step is compilation itself. If compilation finishes successfully, the created image will be locate in `build/<board_name>` directory. 
 
 #### Extra arguments for `build_uboot` command:
 * **-u/--updt**  &emsp;Clean sources and update your local branch. Also remove the configurations
 * **-c/--clean** &emsp;Just clean sources (remove all uncommitted changes)
-* **-p/--patch** &emsp;Create patch from working sources if compilation finish successful
+* **-p/--patch** &emsp;Create patch from working sources if compilation finishes successfully
 * **-m/--mcfg**  &emsp;Run menuconfig
 * **-s/--surl**  &emsp;&emsp;Set external GitRepo URL for U-Boot sources (optional)
 * **-t/--btool** &emsp;Set the path for external toolchain (optional)
@@ -43,12 +43,12 @@ For applying own patches, configs or sources use `mydata` directory inside the w
 
 ## build_kernel
 
-The `build_kernel` command compile the Linux Kernel image, modules and Device Tree Blob (*.dtb) for selected i.MX board. Its usage is similar like in `build_uboot` command. 
+The `build_kernel` command compiles the Linux Kernel image, modules and Device Tree Blob (*.dtb) for selected i.MX board. Its usage is similar like in `build_uboot` command. 
 
 #### Extra arguments for `build_kernel` command:
 * **-u/--updt**  &emsp;Clean sources and update your local branch. Also remove the configurations
 * **-c/--clean** &emsp;Just clean sources (remove all uncommitted changes)
-* **-p/--patch** &emsp;Create patch from working sources if compilation finish successful
+* **-p/--patch** &emsp;Create patch from working sources if compilation finishes successfully
 * **-z/--zip**   &emsp;&emsp;Compress build data into zip archive
 * **-m/--mcfg**  &emsp;Run menuconfig
 * **-i/--img**   &emsp;&emsp;Set Image Type (Image, uImage or zImage <default>)
@@ -68,7 +68,7 @@ For applying own patches, configs or sources use `mydata` directory similar way 
 
 ## build_rootfs
 
-The `build_rootfs` command generate the Debian or Ubuntu based Root-FS for selected i.MX board.
+The `build_rootfs` command generates the Debian or Ubuntu based Root-FS for selected i.MX board.
 
 >This command must be run with **root** privileges: **sudo build_rootfs**.
 
@@ -140,7 +140,7 @@ The `build_image` command generate the SD-Card image from U-Boot, Kernel and Roo
 * **-e/--extr** &emsp;Extract SD Card Image <path to image>
 * **-s/--sfatp** &emsp;Set FAT16 partition size in MB (default: 20)
 * **-f/--sfree** &emsp;Set RootFS free space in MB (default: 200)
-* **-c** &emsp;&emsp;&emsp;&emsp;Comress SD image: zip or gzip (default: zip)
+* **-c** &emsp;&emsp;&emsp;&emsp;Compress SD image: zip or gzip (default: zip)
 
 #### SD-Card Image Format (2GB)
 
