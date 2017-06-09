@@ -79,6 +79,26 @@ The `build_rootfs` command generate the Debian or Ubuntu based Root-FS for selec
 
 For copy additional files into Root-FS use `mydata` directory inside the working directory
 
+#### Required kernel configuration for rootfs running `systemd` (Debian, Ubuntu, ...)
+```
+General setup  --->
+	[*] Control Group support
+	[*] open by fhandle syscalls
+	[ ] Enable deprecated sysfs features to support old userspace tools
+	[*] Configure standard kernel features (expert users)  --->
+		[*] Enable eventpoll support
+		[*] Enable signalfd() system call
+		[*] Enable timerfd() system call
+Device Drivers  --->
+	Generic Driver Options  --->
+		[*] Maintain a devtmpfs filesystem to mount at /dev
+File systems  --->
+	[*] Inotify support for userspace
+	Pseudo filesystems  --->
+		[*] /proc file system support
+		[*] sysfs file system support
+```
+
 #### *Example: How to generate Debian Jessie rootfs for i.MX7D SABRE board*
 ```sh
   $ mkdir rootfs && cd rootfs
