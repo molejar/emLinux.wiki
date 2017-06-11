@@ -68,16 +68,41 @@ For applying own patches, configs or sources use `mydata` directory similar way 
 
 ## build_rootfs
 
-The `build_rootfs` command generates the Debian or Ubuntu based Root-FS for selected i.MX board.
-
 >This command must be run with **root** privileges: **sudo build_rootfs**.
+
+The `build_rootfs` command generates the Debian or Ubuntu based rootfs for selected i.MX board. If operation finish successfully, the generated rootfs archive will be locate inside `build` directory. 
 
 #### Extra arguments for `build_rootfs` command:
 * **-i** &emsp;Create initial config and exit
 * **-n** &emsp;New build, ignore initial config
 * **-o** &emsp;Extract rootfs into specified directory
 
-For copy additional files into Root-FS use `mydata` directory inside the working directory
+The content of rootfs can be modified by editing `build.cfg` if will used `-i` argument. 
+
+```
+PROJECT=ROOTFS
+# Architecture
+ROOTFS_ARCH=armhf
+# Distribution Specific
+ROOTFS_DISTRO=debian
+ROOTFS_CODENAME=jessie
+ROOTFS_MIRROR=http://ftp.debian.org/debian/
+ROOTFS_VARIANT=
+ROOTFS_COMPONENTS=main,contrib,non-free
+ROOTFS_INCLUDE=ca-certificates,openssh-server,locales,dialog,apt-utils,sudo,
+ROOTFS_EXCLUDE=eject,fdutils
+# Board Specific
+ROOTFS_BOARD=imx7d-sdb
+ROOTFS_DUART=ttymxc0
+ROOTFS_SDCARD=mmcblk0
+ROOTFS_ETHDEV=eth0
+# root password (if empty... disabled)
+ROOTFS_PASSWD=root
+ROOTFS_LANG=en_US.UTF-8
+ROOTFS_HOSTNAME=debian-imx
+```
+
+For copy additional files into rootfs use `mydata` directory inside the working directory
 
 #### Required kernel configuration for rootfs running `systemd` (Debian, Ubuntu, ...)
 ```
@@ -131,9 +156,9 @@ File systems  --->
 
 ## build_image
 
-The `build_image` command generate the SD-Card image from U-Boot, Kernel and RootFS.
-
 >This command must be run with **root** privileges: **sudo build_image**.
+
+The `build_image` command generate the SD-Card image from U-Boot, Kernel and RootFS.
 
 #### Extra arguments for `build_image` command:
 * **-i/--init** &emsp;Create required dirs and exit
