@@ -8,4 +8,4 @@
   * [[build_kernel | Commands#build_kernel]]
   * [[build_rootfs | Commands#build_rootfs]]
   * [[build_image | Commands#build_image]]
-* [[VM | VM]]
+* [[Virtual Machine | VM]]
