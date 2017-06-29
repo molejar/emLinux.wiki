@@ -9,4 +9,4 @@
   * [[build_rootfs | Commands#build_rootfs]]
   * [[build_image | Commands#build_image]]
 * [[Virtual Machine | VM]]
-  * [[Vagrant commands | Vagrant]]
+  * [[Vagrant | Vagrant]]
