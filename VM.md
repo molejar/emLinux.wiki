@@ -40,7 +40,7 @@ For exiting from SSH session just push `Ctrl+D` keys or run `logout`. The comman
 
 ### How to Customize VM-Box
 
-The default configuration for VM is stored in `default.conf` file and is using the YAML syntax. You can edit it directly or create a local configuration file `local.conf` with customized settings.
+The default configuration for VM is stored in [default.conf](https://github.com/molejar/emLinux/blob/master/default.conf) file and is using the YAML syntax. You can edit it directly or create a local configuration file [local.conf](https://github.com/molejar/emLinux/blob/master/local.conf) with customized settings.
 
 
 ### FAQ
