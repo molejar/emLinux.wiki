@@ -22,54 +22,21 @@ Install vagrant plugin for adding VirtualBox guest support in Windows OS. Run it
   $ vagrant plugin install vagrant-vbguest
 ```
 
-1. Run following command to bring the Vagrant virtual machine box (VM-Box) up and provision it for compiling the tools:
+Run `vagrant up` to bring the virtual machine box (VM-Box) up and provision it. After the VM-Box is brought up and provisioned use `vagrant ssh` to enter an SSH session on it.
 
 ```bash
   $ vagrant up
-```
-
-2. After the virtual machine is brought up and provisioned use next command to enter an SSH session on it:
-
-```bash
+  $ ...
   $ vagrant ssh
 ```
 
-### Other useful commands 
-
-For exiting from SSH session just push `Ctrl+D` keys or run command:
+For exiting from SSH session just push `Ctrl+D` keys or run `logout`. The command `vagrant halt` shutdown actually running VM-Box
 
 ```bash
   $ logout
-```
-
-For temporarily shutdown the VM-Box use the following command:
-
-```bash
+  $ ...
   $ vagrant halt
 ```
-
-Update the VM-Box source image if you get the message that new version have been founded.
-
-```bash
-  $ vagrant box update
-```
-
-If you change any VM-Box settings (e.g. changing the memory size in `local.conf`) you'll need to reload the box with the following command:
-
-```bash
-  $ vagrant reload
-```
-
-To delete the VM-Box and the data it contains run the following command:
-
-```bash
-  $ vagrant destroy
-```
-
-> Use it with caution!. When you run `vagrant up` again your VM box will be completely fresh.
-
-The description of all Vagrant commands are located here: [https://www.vagrantup.com/docs/cli](https://www.vagrantup.com/docs/cli/)
-
 
 ### How to Customize VM-Box
 
