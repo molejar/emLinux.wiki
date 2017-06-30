@@ -38,6 +38,14 @@ For exiting from SSH session just push `Ctrl+D` keys or run `logout`. The comman
   $ vagrant halt
 ```
 
+### Other useful commands
+
+* **`vagrant reload`** - reload the virtual machine with actual config, e.g. if you change the memory size or some  in `local.conf`)
+* **`vagrant destroy`** - completely remove the virtual machine with all user data (when you run `vagrant up` again your VM will be completely fresh)
+* **`vagrant box update`** - update the box for the current Vagrant environment if there are updates available.
+
+The description of all Vagrant commands are located here: [https://www.vagrantup.com/docs/cli](https://www.vagrantup.com/docs/cli/)
+
 ### How to Customize VM-Box
 
 The default configuration for VM is stored in [default.conf](https://github.com/molejar/emLinux/blob/master/default.conf) file and is using the YAML syntax. You can edit it directly or create a local configuration file [local.conf](https://github.com/molejar/emLinux/blob/master/local.conf) with customized settings.
