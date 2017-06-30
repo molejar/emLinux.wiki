@@ -11,6 +11,16 @@ You must have installed the following software in your host OS:
 -  [Vagrant](https://www.vagrantup.com/) - Create and configure lightweight, reproducible, and portable development environments.
 -  [Git](https://git-scm.com/downloads) - Free and open source distributed version control system designed to handle everything from small to very large projects with speed and efficiency.
 
+### Useful commands
+
+* **`vagrant up`** - bring the virtual machine up and provision it
+* **`vagrant ssh`** - enter SSH session for provisioned virtual machine
+* **`vagrant halt`** - shutdown actually running virtual machine
+* **`vagrant reload`** - reload the virtual machine with actual config, e.g. if you change the memory size or some  in `local.conf`)
+* **`vagrant destroy`** - completely remove the virtual machine with all user data (when you run `vagrant up` again your VM will be completely fresh)
+* **`vagrant box update`** - update the box for the current Vagrant environment if there are updates available.
+
+The description of all Vagrant commands are located here: [https://www.vagrantup.com/docs/cli](https://www.vagrantup.com/docs/cli/)
 
 ### How to Start
 
@@ -37,14 +47,6 @@ For exiting from SSH session just push `Ctrl+D` keys or run `logout`. The comman
   $ ...
   $ vagrant halt
 ```
-
-### Other useful commands
-
-* **`vagrant reload`** - reload the virtual machine with actual config, e.g. if you change the memory size or some  in `local.conf`)
-* **`vagrant destroy`** - completely remove the virtual machine with all user data (when you run `vagrant up` again your VM will be completely fresh)
-* **`vagrant box update`** - update the box for the current Vagrant environment if there are updates available.
-
-The description of all Vagrant commands are located here: [https://www.vagrantup.com/docs/cli](https://www.vagrantup.com/docs/cli/)
 
 ### How to Customize VM-Box
 
