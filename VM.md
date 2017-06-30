@@ -16,7 +16,7 @@ You must have installed the following software in your host OS:
 * **`vagrant up`** - bring the VM up and provision it
 * **`vagrant ssh`** - enter SSH session for provisioned VM
 * **`vagrant halt`** - shutdown actually running VM
-* **`vagrant reload`** - reload the VM with actual config, e.g. if you change the memory size or some  in `local.conf`)
+* **`vagrant reload`** - reload the VM with actual config, e.g. if you change the memory size or some else in `local.conf`
 * **`vagrant destroy`** - completely remove the VM with all user data (when you run `vagrant up` again your VM will be completely fresh)
 * **`vagrant box update`** - update the box for the current Vagrant environment if there are updates available.
 
@@ -50,7 +50,7 @@ For exiting from SSH session just push `Ctrl+D` keys or run `logout`. The comman
 
 ### How to Customize VM
 
-The default configuration for VM is stored in [default.conf](https://github.com/molejar/emLinux/blob/master/default.conf) file and is using the YAML syntax. You can edit it directly or create a local configuration file [local.conf](https://github.com/molejar/emLinux/blob/master/local.conf) with customized settings.
+The default configuration for VM is stored in [default.conf](https://github.com/molejar/emLinux/blob/master/default.conf) file and is using the YAML syntax. You can edit it directly, but better is to use a [local.conf](https://github.com/molejar/emLinux/blob/master/local.conf) file for local modifications.  
 
 
 ### FAQ
