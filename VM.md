@@ -19,12 +19,13 @@ You must have installed the following software in your host OS:
 * **`vagrant reload`** - reload the VM with actual config, e.g. if you change the memory size or some else in `local.conf`
 * **`vagrant destroy`** - completely remove the VM with all user data (when you run `vagrant up` again your VM will be completely fresh)
 * **`vagrant box update`** - update the box for the current Vagrant environment if there are updates available.
+* **`vagrant plugin install <plugin name>`** - install [Vagrant plugin](http://vagrant-lists.github.io)
 
 The description of all Vagrant commands are located here: [https://www.vagrantup.com/docs/cli](https://www.vagrantup.com/docs/cli/)
 
 ### How to Start
 
-Open shell terminal and navigate into root directory with `Vagrantfile` script (use Git BASH instead of CMD in Windows OS).
+Open shell terminal and navigate into root directory with [Vagrantfile](https://github.com/molejar/emLinux/blob/master/Vagrantfile) script (use Git BASH instead of CMD in Windows OS).
 
 Install vagrant plugin for adding VirtualBox guest support in Windows OS. Run it only first time after installing Vagrant application
 
@@ -32,7 +33,7 @@ Install vagrant plugin for adding VirtualBox guest support in Windows OS. Run it
   $ vagrant plugin install vagrant-vbguest
 ```
 
-Run `vagrant up` to bring the VM up and provision it. After the VM is brought up and provisioned use `vagrant ssh` to enter an SSH session on it.
+Run `vagrant up` to bring the VM up and provision it. If your PC has more than one network adapter, then select the right for internet access. After the VM is brought up and provisioned use `vagrant ssh` command to enter an SSH session on it.
 
 ```bash
   $ vagrant up
