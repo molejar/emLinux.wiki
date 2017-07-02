@@ -60,5 +60,9 @@ The default configuration for VM is stored in [default.conf](https://github.com/
 *Sometime it takes longer time to start up the machine and vagrant finish with error. Just rerun the `vagrant up` command.*
 <br>
 <br>
+**SSH session is broken if run `vagrant ssh`:**<br>
+*Use external ssh client like "putty"*
+<br>
+<br>
 **In Windows I'm not able connect to SAMBA share:**<br>
 *The hostname must be unique on the same network, else can collide with other machines.*
