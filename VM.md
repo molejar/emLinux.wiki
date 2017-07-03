@@ -9,7 +9,6 @@ You must have installed the following software in your host OS:
 
 -  [VirtualBox](https://www.virtualbox.org/) - General-purpose full virtualizer for x86 hardware, targeted at server, desktop and embedded use.
 -  [Vagrant](https://www.vagrantup.com/) - Create and configure lightweight, reproducible, and portable development environments.
--  [Git](https://git-scm.com/downloads) - Free and open source distributed version control system designed to handle everything from small to very large projects with speed and efficiency.
 
 ### Useful commands
 
@@ -25,7 +24,7 @@ The description of all Vagrant commands are located here: [https://www.vagrantup
 
 ### How to Start
 
-Open shell terminal and navigate into root directory with [Vagrantfile](https://github.com/molejar/emLinux/blob/master/Vagrantfile) script (use Git BASH instead of CMD in Windows OS).
+Open shell terminal and navigate into root directory with [Vagrantfile](https://github.com/molejar/emLinux/blob/master/Vagrantfile) script.
 
 Install vagrant plugin for adding VirtualBox guest support in Windows OS. Run it only first time after installing Vagrant application
 
@@ -60,8 +59,8 @@ The default configuration for VM is stored in [default.conf](https://github.com/
 *Sometime it takes longer time to start up the machine and vagrant finish with error. Just rerun the `vagrant up` command.*
 <br>
 <br>
-**SSH session is broken if run `vagrant ssh`:**<br>
-*Use external ssh client like "putty"*
+**SSH session is broken if run `vagrant ssh` in Windows OS:**<br>
+*Git BASH could have problem with Vagrant SSH client. Use CMD or external ssh client like "putty"*
 <br>
 <br>
 **In Windows I'm not able connect to SAMBA share:**<br>
