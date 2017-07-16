@@ -35,7 +35,7 @@ uClibc, with different size/features.
 
 #### Toolchain generators:
 * [Crosstool-NG](http://crosstool-ng.github.io/) is a tool that automates the process of generating the toolchain. Allows more flexibility than pre-compiled toolchains.
-* [Buildroot](https://buildroot.org/), [PTXdist](http://www.pengutronix.de/software/ptxdist/index_en.html), [Yocto](https://www.yoctoproject.org/), ...
+* [Buildroot](https://buildroot.org/), [PTXdist](http://www.pengutronix.de/software/ptxdist), [Yocto](https://www.yoctoproject.org/), ...
 
 ## Bootloader
 Main role of the bootloader is to initialize some basic hardware peripherals, load the Linux kernel image and run it. For embedded systems today exist two open-source projects:
@@ -56,5 +56,5 @@ In a Linux system, applications, libraries, configurations and data are stored i
 
 #### Some of the favorite Root-FS generators:
 * [Buildroot](https://buildroot.org) is a simple, efficient and easy-to-use tool to generate embedded Linux systems through cross-compilation.
-* [PTXdist](http://www.pengutronix.de/software/ptxdist/index_en.html) is a GPL licensed build system for userlands, started by Pengutronix. It uses the Kconfig configuration system from the Linux kernel.
+* [PTXdist](http://www.pengutronix.de/software/ptxdist) is a GPL licensed build system for userlands, started by Pengutronix. It uses the Kconfig configuration system from the Linux kernel.
 * [Yocto Project](https://www.yoctoproject.org) is an open source collaboration project that provides templates, tools and methods to help you create custom Linux-based systems for embedded products regardless of the hardware architecture
