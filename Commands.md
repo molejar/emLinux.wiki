@@ -18,7 +18,7 @@ The `build_toolchain` command is managing the install procedure of cross-compile
 
 ## build_uboot
 
-The `build_uboot` command compiles the U-Boot image for selected i.MX board. When executing for the first time in a new directory, you will need to select the source repository. NXP is covering the first two repositories (**internal - private** and **external - public**). The last repository is covered by the NXP community. After cloning of the selected repository into your disk you will be asked to select a working branch from all existing branches in this repository. You need to know which branch contains sources that you want. In the next step you can select the target board for which the U-Boot image will be compiled. The last step is compilation itself. If compilation finishes successfully, the created image will be locate in `build/<board_name>` directory. 
+The `build_uboot` command compiles the U-Boot image for selected i.MX board. When executing for the first time in a new directory, you will need to select the source repository. NXP is covering the first two repositories (**internal** - private and **external** - public). The last repository is covered by the NXP community. After cloning of the selected repository into your disk you will be asked to select a working branch from all existing branches in this repository. You need to know which branch contains sources that you want. In the next step you can select the target board for which the U-Boot image will be compiled. The last step is compilation itself. If compilation finishes successfully, the created image will be locate in `build/<board_name>` directory. 
 
 #### Extra arguments for `build_uboot` command:
 * **-u/--updt**  &emsp;Clean sources and update your local branch. Also remove the configurations
@@ -53,7 +53,7 @@ The `build_kernel` command compiles the Linux Kernel image, modules and Device T
 * **-m/--mcfg**  &emsp;Run menuconfig
 * **-i/--img**   &emsp;&emsp;Set Image Type (Image, uImage or zImage <default>)
 * **-a/--laddr** &emsp;Set target LOADADDR as "0x........" (optional)
-* **-s/--surl**  &emsp;&emsp;Set external GitRepo URL for U-Boot sources (optional)
+* **-s/--surl**  &emsp;&emsp;Set external GitRepo URL for Kernel sources (optional)
 * **-t/--btool** &emsp;Set the path for external toolchain (optional)
 
 For applying own patches, configs or sources use `mydata` directory similar way as in `build_uboot` command
