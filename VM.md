@@ -15,7 +15,7 @@ You must have installed the following software in your host OS:
 * **`vagrant up`** - bring the VM up and provision it
 * **`vagrant ssh`** - enter SSH session for provisioned VM
 * **`vagrant halt`** - shutdown actually running VM
-* **`vagrant reload`** - reload the VM with actual config, e.g. if you change the memory size or some else in `local.conf`
+* **`vagrant reload`** - reload the VM with actual config, e.g. if you change the memory size or some else in [local.conf](https://github.com/molejar/emLinux/blob/master/local.conf)
 * **`vagrant destroy`** - completely remove the VM with all user data (when you run `vagrant up` again your VM will be completely fresh)
 * **`vagrant box update`** - update the box for the current Vagrant environment if there are updates available.
 * **`vagrant plugin install <plugin name>`** - install [Vagrant plugin](http://vagrant-lists.github.io)
@@ -40,7 +40,7 @@ Run `vagrant up` to bring the VM up and provision it. If your PC has more than o
   $ vagrant ssh
 ```
 
-For exiting from SSH session just push `Ctrl+D` keys or run `logout`. The command `vagrant halt` shutdown actually running VM
+For exiting from SSH session just push <kbd>Ctrl</kbd> + <kbd>D</kbd> keys or run `logout`. The command `vagrant halt` shutdown actually running VM
 
 ```bash
   $ logout
