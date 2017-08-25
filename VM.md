@@ -10,6 +10,8 @@ You must have installed the following software in your host OS:
 -  [VirtualBox](https://www.virtualbox.org/) - General-purpose full virtualizer for x86 hardware, targeted at server, desktop and embedded use.
 -  [Vagrant](https://www.vagrantup.com/) - Create and configure lightweight, reproducible, and portable development environments.
 
+> The Vagrant 1.9.7 and upper version doesn't work correctly in Windows 7, please use  Vagrant 1.9.6 !
+
 ### Useful commands
 
 * **`vagrant up`** - bring the VM up and provision it
