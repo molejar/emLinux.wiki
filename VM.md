@@ -21,6 +21,11 @@ You must have installed the following software in your host OS:
 * **`vagrant destroy`** - completely remove the VM with all user data (when you run `vagrant up` again your VM will be completely fresh)
 * **`vagrant box update`** - update the box for the current Vagrant environment if there are updates available.
 * **`vagrant plugin install <plugin name>`** - install [Vagrant plugin](http://vagrant-lists.github.io)
+* **`vagrant status`** – get environment status to see whether machines are running or not.
+
+The commands above effects the states of the virtual machines and the general flow can be described in the following diagram:
+
+
 
 The description of all Vagrant commands are located here: [https://www.vagrantup.com/docs/cli](https://www.vagrantup.com/docs/cli/)
 
