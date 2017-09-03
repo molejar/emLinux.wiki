@@ -25,7 +25,10 @@ You must have installed the following software in your host OS:
 
 The commands above effects the states of the virtual machines and the general flow can be described in the following diagram:
 
-
+<p align="center">
+  <img src="https://github.com/molejar/emLinux/blob/master/doc/images/vagrant_states.jpg" alt="Vagrant states"/>
+</p>
+</br>
 
 The description of all Vagrant commands are located here: [https://www.vagrantup.com/docs/cli](https://www.vagrantup.com/docs/cli/)
 
