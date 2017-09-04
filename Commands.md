@@ -105,24 +105,35 @@ ROOTFS_HOSTNAME=debian-imx
 For copy additional files into rootfs use `mydata` directory inside the working directory
 
 #### Required kernel configuration for rootfs running `systemd` (Debian, Ubuntu, ...)
-```
-General setup  --->
-	[*] Control Group support
-	[*] open by fhandle syscalls
-	[ ] Enable deprecated sysfs features to support old userspace tools
-	[*] Configure standard kernel features (expert users)  --->
-		[*] Enable eventpoll support
-		[*] Enable signalfd() system call
-		[*] Enable timerfd() system call
-Device Drivers  --->
-	Generic Driver Options  --->
-		[*] Maintain a devtmpfs filesystem to mount at /dev
-File systems  --->
-	[*] Inotify support for userspace
-	Pseudo filesystems  --->
-		[*] /proc file system support
-		[*] sysfs file system support
-```
+
+Linux Kernel version >= **3.7**
+
+Kernel Config Options:
+  `CONFIG_DEVTMPFS`
+  `CONFIG_CGROUPS` (it is OK to disable all controllers)
+  `CONFIG_INOTIFY_USER`
+  `CONFIG_SIGNALFD`
+  `CONFIG_TIMERFD`
+  `CONFIG_EPOLL`
+  `CONFIG_NET`
+  `CONFIG_SYSFS`
+  `CONFIG_PROC_FS`
+  `CONFIG_FHANDLE` (libudev, mount and bind mount handling)
+
+udev will fail to work with the legacy sysfs layout:
+  `CONFIG_SYSFS_DEPRECATED=n`
+
+Legacy hotplug slows down the system and confuses udev:
+  `CONFIG_UEVENT_HELPER_PATH=""`
+
+Userspace firmware loading is not supported and should
+be disabled in the kernel:
+  `CONFIG_FW_LOADER_USER_HELPER=n`
+
+Some udev rules and virtualization detection relies on it:
+  `CONFIG_DMIID`
+
+More details about `systemd` requirements are here: [cgit.freedesktop.org](https://cgit.freedesktop.org/systemd/systemd/tree/README)
 
 #### *Example: How to generate Debian Jessie rootfs for i.MX7D SABRE board*
 ```sh
