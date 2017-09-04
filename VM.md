@@ -36,8 +36,8 @@ The description of all Vagrant commands are located here: [https://www.vagrantup
 
 * **TFTP Server** - Usable for loading kernel and DCD into target by U-Boot. Data must be copied into `/srv/tftp` directory.
 * **NAS Server** - Usable for network boot. RootFS data must be extracted into `/srv/nfs` directory.
-* **SAMBA** - Share home directory with Windows OS. 
-* **packages** - build-essential, gcc-arm-linux-gnueabi, ncurses-dev, qemu-user-static, u-boot-tools, debootstrap and other
+* **SAMBA Share** - Share home directory with Windows OS. 
+* **Installed packages** - build-essential, gcc-arm-linux-gnueabi, ncurses-dev, qemu-user-static, u-boot-tools, debootstrap and other
 
 ### How to Start
 
