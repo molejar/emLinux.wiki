@@ -34,7 +34,7 @@ The description of all Vagrant commands are located here: [https://www.vagrantup
 
 ### Features of running VM
 
-* **TFTP Server** - Usable for loading kernel and DCD into target by U-Boot. Data must be copied into `/srv/tftp` directory.
+* **TFTP Server** - Usable for loading kernel and DTB into target by U-Boot. Data must be copied into `/srv/tftp` directory.
 * **NAS Server** - Usable for network boot. RootFS data must be extracted into `/srv/nfs` directory.
 * **SAMBA Share** - Share home directory with Windows OS. 
 * **Installed packages** - build-essential, gcc-arm-linux-gnueabi, ncurses-dev, qemu-user-static, u-boot-tools, debootstrap and other
