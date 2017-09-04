@@ -32,6 +32,13 @@ The commands above effects the states of the virtual machines and the general fl
 
 The description of all Vagrant commands are located here: [https://www.vagrantup.com/docs/cli](https://www.vagrantup.com/docs/cli/)
 
+### Features of running VM
+
+* **TFTP Server** - Usable for loading kernel and DCD into target by U-Boot. Data must be copied into `/srv/tftp` directory.
+* **NAS Server** - Usable for network boot. RootFS data must be extracted into `/srv/nfs` directory.
+* **SAMBA** - Share home directory with Windows OS. 
+* **packages** - build-essential, gcc-arm-linux-gnueabi, ncurses-dev, qemu-user-static, u-boot-tools, debootstrap and other
+
 ### How to Start
 
 Open shell terminal and navigate into root directory with [Vagrantfile](https://github.com/molejar/emLinux/blob/master/Vagrantfile) script.
