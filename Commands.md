@@ -109,29 +109,29 @@ For copy additional files into rootfs use `mydata` directory inside the working 
 Linux Kernel version >= **3.7**
 
 Kernel Config Options:
-  `CONFIG_DEVTMPFS`
-  `CONFIG_CGROUPS` (it is OK to disable all controllers)
-  `CONFIG_INOTIFY_USER`
-  `CONFIG_SIGNALFD`
-  `CONFIG_TIMERFD`
-  `CONFIG_EPOLL`
-  `CONFIG_NET`
-  `CONFIG_SYSFS`
-  `CONFIG_PROC_FS`
-  `CONFIG_FHANDLE` (libudev, mount and bind mount handling)
+* `CONFIG_DEVTMPFS`
+* `CONFIG_CGROUPS` (it is OK to disable all controllers)
+* `CONFIG_INOTIFY_USER`
+* `CONFIG_SIGNALFD`
+* `CONFIG_TIMERFD`
+* `CONFIG_EPOLL`
+* `CONFIG_NET`
+* `CONFIG_SYSFS`
+* `CONFIG_PROC_FS`
+* `CONFIG_FHANDLE` (libudev, mount and bind mount handling)
 
 udev will fail to work with the legacy sysfs layout:
-  `CONFIG_SYSFS_DEPRECATED=n`
+* `CONFIG_SYSFS_DEPRECATED=n`
 
 Legacy hotplug slows down the system and confuses udev:
-  `CONFIG_UEVENT_HELPER_PATH=""`
+* `CONFIG_UEVENT_HELPER_PATH=""`
 
 Userspace firmware loading is not supported and should
 be disabled in the kernel:
-  `CONFIG_FW_LOADER_USER_HELPER=n`
+* `CONFIG_FW_LOADER_USER_HELPER=n`
 
 Some udev rules and virtualization detection relies on it:
-  `CONFIG_DMIID`
+* `CONFIG_DMIID`
 
 More details about `systemd` requirements are here: [cgit.freedesktop.org](https://cgit.freedesktop.org/systemd/systemd/tree/README)
 
