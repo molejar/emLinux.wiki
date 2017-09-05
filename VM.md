@@ -32,13 +32,6 @@ The commands above effects the states of the virtual machines and the general fl
 
 The description of all Vagrant commands are located here: [https://www.vagrantup.com/docs/cli](https://www.vagrantup.com/docs/cli/)
 
-### Features of running VM
-
-* **TFTP Server** - Usable for loading kernel and DTB into target by U-Boot. Data must be copied into `/srv/tftp` directory.
-* **NAS Server** - Usable for network boot. RootFS data must be extracted into `/srv/nfs` directory.
-* **SAMBA Share** - Easy access to home directory in VM from Windows OS. 
-* **Installed packages** - build-essential, gcc-arm-linux-gnueabi, ncurses-dev, qemu-user-static, u-boot-tools, debootstrap and other
-
 ### How to Start
 
 Open shell terminal and navigate into root directory with [Vagrantfile](https://github.com/molejar/emLinux/blob/master/Vagrantfile) script.
@@ -69,6 +62,12 @@ For exiting from SSH session just push <kbd>Ctrl</kbd> + <kbd>D</kbd> keys or ru
 
 The default configuration for VM is stored in [default.conf](https://github.com/molejar/emLinux/blob/master/default.conf) file and is using the YAML syntax. You can edit it directly, but better is to use a [local.conf](https://github.com/molejar/emLinux/blob/master/local.conf) file for local modifications.  
 
+### Features of running VM
+
+* **TFTP Server** - Usable for loading kernel and DTB into target by U-Boot. Data must be copied into `/srv/tftp` directory.
+* **NAS Server** - Usable for network boot. RootFS data must be extracted into `/srv/nfs` directory.
+* **SAMBA Share** - Easy access to home directory in VM from Windows OS. 
+* **Installed packages** - build-essential, gcc-arm-linux-gnueabi, ncurses-dev, qemu-user-static, u-boot-tools, debootstrap and other
 
 ### FAQ
 
