@@ -30,6 +30,14 @@ The commands above effects the states of the virtual machines and the general fl
 </p>
 </br>
 
+Other useful commands are:
+
+>It doesn't mater in which state you call any from following commands if the VM have been created.
+
+* **`vagrant snapshot save <snapshot name>`** - save a new named snapshot
+* **`vagrant snapshot restore <snapshot name>`** - restore the named snapshot
+* **`vagrant snapshot list`** - will list all the snapshots taken.
+
 The description of all Vagrant commands are located here: [https://www.vagrantup.com/docs/cli](https://www.vagrantup.com/docs/cli/)
 
 ### How to Start
