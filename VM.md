@@ -30,9 +30,7 @@ The commands above effects the states of the virtual machines and the general fl
 </p>
 </br>
 
-Other useful commands are:
-
->It doesn't mater in which state you call any from following commands if the VM have been created.
+Other useful commands are for saving and restoring a snapshot from existing VM (it doesn't mater in which state of VM you call this commands).
 
 * **`vagrant snapshot save <snapshot name>`** - save a new named snapshot
 * **`vagrant snapshot restore <snapshot name>`** - restore the named snapshot
