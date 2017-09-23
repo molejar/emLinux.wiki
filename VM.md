@@ -19,9 +19,9 @@ You must have installed the following software in your host OS:
 * **`vagrant halt`** - shutdown actually running VM
 * **`vagrant reload`** - reload the VM with actual config, e.g. if you change the memory size or some else in [local.conf](https://github.com/molejar/emLinux/blob/master/local.conf)
 * **`vagrant destroy`** - completely remove the VM with all user data (when you run `vagrant up` again your VM will be completely fresh)
+* **`vagrant status`** – get environment status to see whether machines are running or not.
 * **`vagrant box update`** - update the box for the current Vagrant environment if there are updates available.
 * **`vagrant plugin install <plugin name>`** - install [Vagrant plugin](http://vagrant-lists.github.io)
-* **`vagrant status`** – get environment status to see whether machines are running or not.
 
 The commands above effects the states of the virtual machines and the general flow can be described in the following diagram:
 
@@ -30,7 +30,7 @@ The commands above effects the states of the virtual machines and the general fl
 </p>
 </br>
 
-Other useful commands are for saving and restoring a snapshot from VM (it doesn't mater in which state of VM you will call it, but the VM must be created).
+commands for saving and restoring a snapshot from VM.
 
 * **`vagrant snapshot save <snapshot name>`** - save a new named snapshot
 * **`vagrant snapshot restore <snapshot name>`** - restore the named snapshot
