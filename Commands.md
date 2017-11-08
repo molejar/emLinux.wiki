@@ -33,7 +33,7 @@ For applying own patches, configs or sources use `mydata` directory inside the w
 * **mydata/patch** - here put your patches which will be applied to cloned u-boot sources
 * **mydata/source** - here put your sources which will be copied into u-boot sources
 
-#### *Example: How to build U-Boot for i.MX7D SABRE board*
+#### *Example:*
 ```sh
   $ mkdir uboot && cd uboot
   $ 
@@ -58,7 +58,7 @@ The `build_kernel` command compiles the Linux Kernel image, modules and Device T
 
 For applying own patches, configs or sources use `mydata` directory similar way as in `build_uboot` command
 
-#### *Example: How to build Linux kernel for i.MX7D SABRE board*
+#### *Example:*
 ```sh
   $ mkdir kernel && cd kernel
   $ 
@@ -135,7 +135,7 @@ Some udev rules and virtualization detection relies on it:
 
 More details about `systemd` requirements are here: [cgit.freedesktop.org](https://cgit.freedesktop.org/systemd/systemd/tree/README)
 
-#### *Example: How to generate Debian Jessie rootfs for i.MX7D SABRE board*
+#### *Example: i.MX7D SABRE board*
 ```sh
   $ mkdir rootfs && cd rootfs
   $ 
